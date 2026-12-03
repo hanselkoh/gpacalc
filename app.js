@@ -4,7 +4,7 @@ const termPlan = [
   ]},
   { term: "Term 2", colour: "violet", modules: [
     ["Software Development Practices", "IT43001FP", 3], ["Programming 2", "PROG2", 3],
-    ["Immersive Environment Development", "IMMENV", 3], ["{TRACK} 1", "TRACK1", 2, "track"]
+    ["Immersive Environment Development", "IMMENV", 2], ["{TRACK} 1", "TRACK1", 2, "track"]
   ]},
   { term: "Term 3", colour: "blue", modules: [
     ["Gamification Concept", "GD43001FP", 3], ["Game Programming", "GD43002FP", 3],
@@ -23,7 +23,7 @@ const termPlan = [
     ["Design Thinking", "DDT", 3], ["{TRACK} 3", "TRACK3", 2, "track"]
   ]},
   { term: "Terms 7 & 8", colour: "yellow", modules: [
-    ["Industry Attachment", "GD53006FPE", 8]
+    ["Industry Attachment", "GD53006FPE", 8], ["Video Creation for Social Media", "VIDSOCIAL", 2]
   ]}
 ];
 
@@ -284,7 +284,7 @@ function updateTermSummaries() {
 
 function updateScore() {
   const result = calculate();
-  const totalGraded = state.pathway === "ppd" ? 21 : 18;
+  const totalGraded = state.pathway === "ppd" ? 22 : 19;
   gpaValue.textContent = result.gpa === null ? "—" : result.gpa.toFixed(2);
   completedCredits.textContent = result.credits;
   remainingModules.textContent = Math.max(0, totalGraded - result.gradedModules);
