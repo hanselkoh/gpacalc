@@ -12,18 +12,18 @@ const termPlan = [
   ]},
   { term: "Term 4", colour: "peach", modules: [
     ["Game Development", "GD43004FP", 3], ["Game Level Production", "GD43005FP", 3],
-    ["Service Excellence Technology", "SERVTECH", 3], ["{TRACK} 2", "TRACK2", 2, "track"]
+    ["Fundamentals of Sustainability & Circular Economy", "SERVTECH", 3], ["{TRACK} 2", "TRACK2", 2, "track"]
   ]},
-  { term: "Terms 5 & 6", colour: "yellow", modules: [
-    ["Industry Attachment", "GD53006FPE", 8]
-  ]},
-  { term: "Term 7", colour: "blue", modules: [
+  { term: "Term 5", colour: "blue", modules: [
     ["Geospatial Applications", "GD53003FP", 3], ["Immersive Applications", "GD53002FP", 3],
     ["Robotic Process Automation", "RPA", 3]
   ]},
-  { term: "Term 8", colour: "green", modules: [
+  { term: "Term 6", colour: "green", modules: [
     ["Built Environment Visualisation", "GD53001FP", 3], ["Humanoid Programming", "GD53004FP", 3],
     ["Design Thinking", "DDT", 3], ["{TRACK} 3", "TRACK3", 2, "track"]
+  ]},
+  { term: "Terms 7 & 8", colour: "yellow", modules: [
+    ["Industry Attachment", "GD53006FPE", 8]
   ]}
 ];
 
